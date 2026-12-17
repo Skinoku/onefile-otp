@@ -1,0 +1,17 @@
+# Secrets: exported QR codes, photos and vaults must never be committed
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.gif
+*.bmp
+!tests/export-1.png
+!tests/export-2.jpg
+*vault*.json
+*.lock
+.vault-*
+
+__pycache__/
+*.pyc
+.venv/
